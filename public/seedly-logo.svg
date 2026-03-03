@@ -1,0 +1,13 @@
+<svg viewBox="0 0 800 300" xmlns="http://www.w3.org/2000/svg" width="200" height="75">
+  <!-- Orange S -->
+  <g fill="#FF7A00">
+    <path d="M 80 40 Q 50 40 50 80 Q 50 110 80 120 L 30 120 Q 20 120 20 140 Q 20 180 80 180 Q 110 180 110 150 Q 110 130 90 125 L 140 125 Q 150 125 150 105 Q 150 40 80 40 Z" fill="#FF7A00"/>
+    <path d="M 80 210 Q 50 210 50 250 Q 50 280 80 290 L 30 290 Q 20 290 20 310 Q 20 350 80 350 Q 110 350 110 320 Q 110 300 90 295 L 140 295 Q 150 295 150 275 Q 150 210 80 210 Z" fill="#FF7A00"/>
+  </g>
+
+  <!-- Black text "eedly" -->
+  <text x="240" y="200" font-family="Arial, sans-serif" font-size="140" font-weight="400" fill="#000000">eedly</text>
+  
+  <!-- Tagline -->
+  <text x="240" y="260" font-family="Georgia, serif" font-size="40" font-style="italic" fill="#000000">No idea? No problem!</text>
+</svg>
