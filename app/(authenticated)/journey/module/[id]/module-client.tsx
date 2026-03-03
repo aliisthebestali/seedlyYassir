@@ -39,7 +39,7 @@ export function ModuleClient({ module, moduleId }: { module: any; moduleId: numb
     await new Promise(resolve => setTimeout(resolve, 500))
     
     setSubmittedAssignment(true)
-    addXP(100)
+    addXP(100, 'assignment')
     
     // Show success message
     setTimeout(() => {
